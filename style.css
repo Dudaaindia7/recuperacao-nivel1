@@ -1,2 +1,51 @@
-body {background-color: lightblue;
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightblue;
+    color: #333333;
+    padding: 20px;
+}
+
+h1 {
+    color: darkblue;
+}
+
+h2 {
+    color: darkblue;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 15px;
+}
+
+section:last-of-type {
+    background-color: lightyellow;
+    border: 2px solid orange;
+}
+
+img {
+    border-radius: 15px;
+}
+
+header {
+    background-color: skyblue;
+    padding: 20px;
+    text-align: center;
+}
+
+.card {
+    border: 2px solid darkblue;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.cartao-objetivo {
+    background-color: lightyellow;
+    text-align: center;
+}
+
+a:hover {
+    color: orange;
 }
